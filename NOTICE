@@ -1,0 +1,33 @@
+한의대시보드 (가칭, DentalAX 기반 한의원 운영형 a)
+
+원작: DentalAX (https://github.com/FlyingTajo/DentalAX), 작성자 FlyingTajo, Unlicense(퍼블릭 도메인).
+이 저장소는 그 원작을 한의원 업무에 맞게 바꾼 파생판이며 Anthropic의 Claude로 만들었습니다.
+
+프로젝트 자체 LICENSE는 Unlicense입니다. 아래 제3자 코드·글꼴·아이콘에는
+각 저작자의 라이선스가 별도로 적용됩니다. 이 고지는 재라이선스나 법적
+최종 적합성 인증이 아닙니다. 배포할 때 이 파일, THIRD-PARTY-NOTICES.md,
+docs/licenses/ 및 아래 public/ 원문 고지를 함께 보존하세요.
+
+Preact: Copyright (c) 2015-present Jason Miller
+  MIT: public/vendor/PREACT-LICENSE.txt
+htm: Copyright 2018 Google Inc.
+  Apache-2.0: public/vendor/HTM-LICENSE.txt
+  위 두 구성요소의 코드: public/vendor/preact-htm.js
+Lucide: Copyright (c) 2026 Lucide Icons and Contributors
+Feather 유래 해당 아이콘: Copyright (c) 2013-present Cole Bemis
+  ISC 및 해당 부분 MIT 전체 원문·유래 목록:
+  public/js/ui/LUCIDE-LICENSE.txt
+  코드: public/js/ui/icons-data.js
+Pretendard: Copyright (c) 2021, Kil Hyung-jin
+  Reserved Font Name Pretendard
+  SIL Open Font License 1.1: public/fonts/PRETENDARD-LICENSE.txt
+  글꼴: public/fonts/PretendardVariable.woff2
+
+운영 npm 의존성 65개(직접 express 및 전이 의존성)의 개별 저작권·허가·
+조건·면책 원문은 docs/licenses/npm/<패키지>/에 동봉되어 있습니다.
+정확한 잠금 버전과 원문 파일 대응은 THIRD-PARTY-NOTICES.md를 보세요.
+MIT·ISC·BSD-3-Clause 원문의 저작권자와 조건을 루트 LICENSE로 대체하지 마세요.
+
+playwright-core는 개발·시험 도구이며 운영 설치(--omit=dev) 대상이 아닙니다.
+개발 도구 자체를 재배포할 때에는 해당 설치본의 LICENSE, NOTICE,
+ThirdPartyNotices.txt 및 lib/ 아래 추가 고지도 함께 보존해야 합니다.

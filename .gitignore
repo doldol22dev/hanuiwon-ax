@@ -1,0 +1,28 @@
+# 이 파일이 하는 일: git(버전 관리)에 올리지 않을 파일 목록
+node_modules/
+.npm-cache/
+data/
+config.json
+*.log
+
+# 시험·증빙 산출물과 비밀
+/.omo/
+/tmp/
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite*
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.mp4
+*.mov
+*.webm
+*.gguf
+*.safetensors
+*.onnx
