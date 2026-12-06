@@ -29,7 +29,7 @@ DentalAX/
 │  ├─ js/pages/                         화면별 파일 (board.js = 공지 화면, inventory.js = 재고 화면 …)
 │  └─ js/ui/                            공통 부품 (버튼, 표, 팝업, AI 결과 상자 …)
 ├─ tests/                               자동 테스트 (npm test), tests/e2e 브라우저 테스트
-└─ docs/                                문서: PLAN(설계), DECISIONS(결정 이유), CONVENTIONS(개발 규칙), SECURITY, COST, LLM_GUIDE
+└─ docs/                                문서: PLAN(설계), CONVENTIONS(개발 규칙), SECURITY, COST, LLM_GUIDE
 ```
 
 예시

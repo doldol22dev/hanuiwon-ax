@@ -6,7 +6,7 @@
  *
  *   - [완료]를 누르면 기록이 남고 다음 일정 = 완료일 + 주기 로 자동 계산됩니다.
  *   - 주기를 확신할 수 없는 항목은 "주기 확인 필요"로 크게 표시합니다. 실장 이상이 주기를 고칠 수 있습니다.
- *   - 법령·지자체 기준은 바뀔 수 있으므로 화면 맨 위에 "법률 자문이 아님" 안내를 둡니다. (docs/DECISIONS.md D-12)
+ *   - 법령·지자체 기준은 바뀔 수 있으므로 화면 맨 위에 "법률 자문이 아님" 안내를 둡니다.
  */
 import { html, useState, useEffect, fmtDate, fmtDot, toQuery, todayStr, cx } from '../lib.js';
 import { api } from '../api.js';

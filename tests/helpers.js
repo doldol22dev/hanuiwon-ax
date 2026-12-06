@@ -65,7 +65,7 @@ async function startInstance(dataDir, env = {}) {
 }
 
 async function startServer({ demo = false, profile } = {}) {
-  const evidenceRoot = path.resolve(__dirname, '../.omo/evidence/hanuiwon-a-20261019/run/p5-g');
+  const evidenceRoot = path.resolve(__dirname, '../tmp/test-evidence/p5-g');
   fs.mkdirSync(evidenceRoot, { recursive: true });
   const dataDir = fs.mkdtempSync(path.join(evidenceRoot, 'test-data-'));
   process.env.DENTALAX_DATA_DIR = dataDir;

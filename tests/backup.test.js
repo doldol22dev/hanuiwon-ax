@@ -13,7 +13,7 @@ const { Client } = require('./helpers');
 
 let s;
 before(async () => {
-  const root = path.resolve(__dirname, '../.omo/evidence/hanuiwon-a-20261019/run/p6-r');
+  const root = path.resolve(__dirname, '../tmp/test-evidence/p6-r');
   fs.mkdirSync(root, { recursive: true });
   const dataDir = fs.mkdtempSync(path.join(root, 'test-data-'));
   process.env.DENTALAX_DATA_DIR = dataDir;

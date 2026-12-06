@@ -10,7 +10,7 @@ const http = require('node:http');
 const { Client } = require('./helpers');
 
 const root = path.resolve(process.env.P6_U_PROJECT_ROOT || path.join(__dirname, '..'));
-const evidence = path.resolve(process.env.P6_U_EVIDENCE || path.join(root, '.omo/evidence/hanuiwon-a-20261019/run/p6-u'));
+const evidence = path.resolve(process.env.P6_U_EVIDENCE || path.join(root, 'tmp/test-evidence/p6-u'));
 fs.mkdirSync(evidence, { recursive: true });
 
 function command(args, env = {}, cwd = root, executable = process.execPath) {
